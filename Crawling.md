@@ -40,7 +40,7 @@
 
 ### 1. Python 및 pip 설치 확인
 
-![Untitled](%E1%84%8F%E1%85%B3%E1%84%85%E1%85%A9%E1%86%AF%E1%84%85%E1%85%B5%E1%86%BC%20%E1%84%80%E1%85%AA%E1%86%AB%E1%84%85%E1%85%A7%E1%86%AB%20862f8d4751b146bd95867fe75a7d4a72/Untitled.png)
+
 
 ### 2. Python 가상 환경 설정
 
