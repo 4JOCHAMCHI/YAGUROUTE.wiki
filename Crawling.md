@@ -76,7 +76,7 @@ pip install selenium(py -m pip install selenium)
 
 ### 5. VS Code 에서 python 코드 작성
 
-![Untitled](%E1%84%8F%E1%85%B3%E1%84%85%E1%85%A9%E1%86%AF%E1%84%85%E1%85%B5%E1%86%BC%20%E1%84%80%E1%85%AA%E1%86%AB%E1%84%85%E1%85%A7%E1%86%AB%20862f8d4751b146bd95867fe75a7d4a72/Untitled%201.png)
+![Untitled 1](https://github.com/user-attachments/assets/3af6ca7b-bdc8-405c-85c8-ac76fa985329)
 
 ### 6. 코드 실행
 
@@ -86,7 +86,7 @@ py yourfilename.py(python yourfilename.py)
 
 ### 7. 결과 확인
 
-![Untitled](%E1%84%8F%E1%85%B3%E1%84%85%E1%85%A9%E1%86%AF%E1%84%85%E1%85%B5%E1%86%BC%20%E1%84%80%E1%85%AA%E1%86%AB%E1%84%85%E1%85%A7%E1%86%AB%20862f8d4751b146bd95867fe75a7d4a72/Untitled%202.png)
+![Untitled 2](https://github.com/user-attachments/assets/1844390b-2421-4ace-88b7-6b7edb800c45)
 
 # 크롤링 테스트
 
@@ -126,7 +126,7 @@ driver.quit()
 
 - 결과
     
-    ![Untitled](%E1%84%8F%E1%85%B3%E1%84%85%E1%85%A9%E1%86%AF%E1%84%85%E1%85%B5%E1%86%BC%20%E1%84%80%E1%85%AA%E1%86%AB%E1%84%85%E1%85%A7%E1%86%AB%20862f8d4751b146bd95867fe75a7d4a72/Untitled%203.png)
+![Untitled 3](https://github.com/user-attachments/assets/8e8d1bd4-7446-4cc0-8915-066f63177a30)
     
 
 결과가 나온 이유? 
@@ -167,7 +167,7 @@ driver.quit()
 
 - 결과
     
-    ![Untitled](%E1%84%8F%E1%85%B3%E1%84%85%E1%85%A9%E1%86%AF%E1%84%85%E1%85%B5%E1%86%BC%20%E1%84%80%E1%85%AA%E1%86%AB%E1%84%85%E1%85%A7%E1%86%AB%20862f8d4751b146bd95867fe75a7d4a72/Untitled%204.png)
+![Untitled 4](https://github.com/user-attachments/assets/d2927aa5-52d4-461c-a4a2-eb02af17bf61)
     
 
 개선사항:  페이지 로딩을 고정대기 방식으로 하여 구현은 간단하지만 비효율적임
@@ -215,7 +215,7 @@ driver.quit()
 
 - 결과
     
-    ![Untitled](%E1%84%8F%E1%85%B3%E1%84%85%E1%85%A9%E1%86%AF%E1%84%85%E1%85%B5%E1%86%BC%20%E1%84%80%E1%85%AA%E1%86%AB%E1%84%85%E1%85%A7%E1%86%AB%20862f8d4751b146bd95867fe75a7d4a72/Untitled%205.png)
+![Untitled 5](https://github.com/user-attachments/assets/f7a72e96-4911-46cc-9431-6154bc1542a7)
     
 
 <aside>
