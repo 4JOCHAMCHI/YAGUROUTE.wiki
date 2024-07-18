@@ -49,10 +49,16 @@ Redis는 In-memory 기반의 데이터 저장소이기 때문에, 서버가 리�
 때문에, 만약 Redis를 cache 이외의 용도로 사용하려면 데이터 백업이 필요함
 
 ### Redis Persistence Option
-- AOF(Append Only File)
-    - 데이터를 변경하는 command 전부를 Redis Protocol 형태의 파일로 저장함
 - RDB
     - 저장 당시의 메모리 내의 데이터를 사진 찍듯 snapshot 형식의 binary 파일로 저장
+    - 비교적 작은 사이즈의 파일로 백업을 하기 때문에(.rdb 파일은 AOF 파일보다 사이즈가 작음) AOF에 비해 로딩속도가 빠름
+    - 특정 조건을 충족할 때의 시점을 스냅샷으로 백업하므로, 스냅샷이 찍히기 전에 redis가 종료된다면 그 사이의 데이터는 복원할 수 없음
+- AOF(Append Only File)
+    - 데이터를 변경하는 command 전부를 Redis Protocol 형태의 파일로 저장. 즉, 모든 쓰기 명령에 대한 로그를 남김
+    - 파일로 명령어를 기록하기 때문에 파일 사이즈가 점점 커지게 됨. 파일 사이즈가 너무 커지면 redis 서버 시작 시 로딩속도가 느려지므로, 특정 사이즈 이상 커지게 되면 rewrite 기능을 통해 사이즈를 줄일 수 있다고 함
+(rewrite :  http://www.redisgate.kr/redis/server/aof_rewrite.php)
+
+
 
 Cache Stampede?
 
